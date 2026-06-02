@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.fundo{
+    background-image: url(img/fundo.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+}
+
+img{
+    justify-content: center;
+    display: flex;
+    margin: auto;
+}
+
+header{
+    height: 150px;
+    background-color: rgb(230, 190, 103);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+
+}
+
+.logo{
+    color: white;
+    
+}
+.logo .texto-destaque{
+    color: brown;
+}
+
+
+nav{
+    display: flex;
+    gap: 60px;
+}
+
+
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 800;
+    text-transform: uppercase;
+    
+}
+
+nav a:hover{
+    color: rgb(230, 61, 193)
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
